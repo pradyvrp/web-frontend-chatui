@@ -1,0 +1,27 @@
+<!-- 1. Define configuration BEFORE loading the script -->
+<script>
+  window.MyChatWidgetConfig = {
+    apiKey: 'YOUR_UNIQUE_API_KEY', // For your backend to identify the site
+    apiUrl:'http://localhost:8000/',
+    theme: {
+      primaryColor: '#4F46E5',     // Indigo
+      backgroundColor: '#ffffff',
+      textColor: '#1f2937',
+      position: 'bottom-right',    // 'bottom-right' or 'bottom-left'
+      borderRadius: '12px'
+    },
+    chat: {
+      title: 'Customer Support',
+      placeholder: 'Type your message here...',
+      welcomeMessage: ' Hi there! How can we help you today?'
+    }
+  };
+</script>
+
+<!-- 2. Load the widget script asynchronously -->
+<script 
+  src="chat-widget.js" 
+  async 
+  defer
+  id="my-chat-widget-script">
+</script>
